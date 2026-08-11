@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery | CodeAlpha Task 1</title>
+  
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1>Photo Gallery</h1>
+      <p>CodeAlpha Task 1 - Image Gallery</p>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Search & Filter Controls -->
+    <div class="controls">
+      <!-- Search Input -->
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search-input" placeholder="Search images">
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cars">Cars</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="tech">Tech</button>
+        <button class="filter-btn" data-filter="abstract">Abstract</button>
+      </div>
+    </div>
+
+    <!-- Image Grid -->
+    <div class="gallery-grid" id="gallery">
+
+      <!-- Item 1: Nature -->
+      <div class="gallery-item" data-category="nature" data-title="Mountain Peak">
+        <img src="images/nature1.jpg" alt="Mountain Peak">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Nature</span>
+            <h3>Mountain Peak</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 2: Architecture -->
+      <div class="gallery-item" data-category="architecture" data-title="Modern Glass Skyscraper">
+        <img src="images/architecture1.jpg" alt="Modern Glass Skyscraper">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Architecture</span>
+            <h3>Modern Glass Skyscraper</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 3: Tech -->
+      <div class="gallery-item" data-category="tech" data-title="Developer Setup">
+        <img src="images/tech1.jpg" alt="Developer Setup">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Tech</span>
+            <h3>Developer Setup</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 4: Abstract -->
+      <div class="gallery-item" data-category="abstract" data-title="Neon Waves">
+        <img src="images/abstract1.jpg" alt="Neon Waves">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Abstract</span>
+            <h3>Neon Waves</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 5: Nature -->
+      <div class="gallery-item" data-category="nature" data-title="Autumn Forest">
+        <img src="images/nature2.jpg" alt="Autumn Forest">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Nature</span>
+            <h3>Autumn Forest</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 6: Architecture -->
+      <div class="gallery-item" data-category="architecture" data-title="Suspension Bridge">
+        <img src="images/architecture2.jpg" alt="Suspension Bridge">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Architecture</span>
+            <h3>Suspension Bridge</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 7: Tech -->
+      <div class="gallery-item" data-category="tech" data-title="Circuit Board">
+        <img src="images/tech2.jpg" alt="Circuit Board">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Tech</span>
+            <h3>Circuit Board</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 8: Abstract -->
+      <div class="gallery-item" data-category="abstract" data-title="Prism Lights">
+        <img src="images/abstract2.jpg" alt="Prism Lights">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Abstract</span>
+            <h3>Prism Lights</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 9: Nature -->
+      <div class="gallery-item" data-category="nature" data-title="Tropical Sunset">
+        <img src="images/nature3.jpg" alt="Tropical Sunset">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Nature</span>
+            <h3>Tropical Sunset</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 10: Toyota Camry -->
+      <div class="gallery-item" data-category="cars" data-title="Toyota Camry">
+        <img src="images/2026eca4-9302-4e46-952c-2de14f0d38eb.png" alt="Toyota Camry">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Cars</span>
+            <h3>Toyota Camry</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 11: Cyberpunk Racing GT -->
+      <div class="gallery-item" data-category="cars" data-title="Cyberpunk Racing GT">
+        <img src="images/OIP (2).jpeg" alt="Cyberpunk Racing GT">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Cars</span>
+            <h3>Cyberpunk Racing GT</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 12: Futuristic Hypercar -->
+      <div class="gallery-item" data-category="cars" data-title="Futuristic Hypercar">
+        <img src="images/OIP (3).jpeg" alt="Futuristic Hypercar">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Cars</span>
+            <h3>Futuristic Hypercar</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+      <!-- Item 13: Lamborghini Aventador -->
+      <div class="gallery-item" data-category="cars" data-title="Lamborghini Aventador">
+        <img src="images/OIP.webp" alt="Lamborghini Aventador">
+        <div class="item-overlay">
+          <div class="item-info">
+            <span class="category-tag">Cars</span>
+            <h3>Lamborghini Aventador</h3>
+          </div>
+          <button class="view-btn"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No Items Found Message -->
+    <div class="no-results" id="no-results">
+      <i class="fa-solid fa-image"></i>
+      <p>No images found matching your search.</p>
+    </div>
+
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <span class="close-btn" id="close-btn">&times;</span>
+    <button class="nav-btn prev-btn" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="nav-btn next-btn" id="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+    
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img">
+      <div class="lightbox-caption">
+        <span id="lightbox-category"></span>
+        <h4 id="lightbox-title"></h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Ashar Ijaz • Built for CodeAlpha</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
